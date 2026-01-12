@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop | Premium Pet Care - Demo</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar glass">
+        <div class="container flex justify-between items-center">
+            <a href="#" class="logo text-gradient">PetShop</a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="#" class="nav-icon" title="Search"><i class='bx bx-search'></i></a>
+                <a href="#" class="nav-icon cart-trigger" title="Cart">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="badge" id="cart-count">0</span>
+                </a>
+                <a href="#" class="nav-icon" title="Login"><i class='bx bx-user'></i></a>
+                <button class="mobile-toggle" id="mobile-toggle">
+                    <i class='bx bx-menu'></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Give your pets <br><span class="text-gradient">The Best Care</span></h1>
+                <p>Discover a world where your furry friends are treated like royalty. We provide premium products, expert services, and a community of pet lovers.</p>
+                <div class="hero-btns">
+                    <a href="#shop" class="btn btn-primary">Shop Now</a>
+                    <a href="#services" class="btn btn-outline" style="margin-left: 15px;">Our Services</a>
+                </div>
+                
+                <div style="margin-top: 40px; display: flex; gap: 30px;">
+                    <div>
+                        <h3 class="text-gradient" style="font-size: 2rem; font-weight: 700;">2k+</h3>
+                        <p style="color: #64748b;">Happy Clients</p>
+                    </div>
+                    <div>
+                        <h3 class="text-gradient" style="font-size: 2rem; font-weight: 700;">500+</h3>
+                        <p style="color: #64748b;">Products</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Cute Dog">
+                
+                <!-- Floating Card Decoration -->
+                <div class="glass" style="position: absolute; bottom: 40px; left: -20px; padding: 15px; border-radius: 15px; display: flex; align-items: center; gap: 10px; box-shadow: var(--shadow-lg); animation: float 4s ease-in-out infinite;">
+                    <div style="width: 40px; height: 40px; background: #e0f2fe; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                        <i class='bx bxs-heart'></i>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 0.9rem; margin: 0;">Top Quality</h4>
+                        <p style="font-size: 0.7rem; color: #64748b; margin: 0;">100% Guaranteed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Shop Section -->
+    <section id="shop" class="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured <span class="text-gradient">Products</span></h2>
+                <p>Handpicked items for your beloved companions</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Dog Food">
+                        <div class="product-overlay">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn add-to-cart"><i class='bx bx-cart-add'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Nutrition</div>
+                        <h3 class="product-title">Premium Kibble Mix</h3>
+                        <div class="product-footer">
+                            <span class="price">$29.99</span>
+                            <div class="rating">
+                                <i class='bx bxs-star' style="color:var(--secondary)"></i> 5.0
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Cat Toy">
+                        <div class="product-overlay">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn add-to-cart"><i class='bx bx-cart-add'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Toys</div>
+                        <h3 class="product-title">Interactive Cat Spinner</h3>
+                        <div class="product-footer">
+                            <span class="price">$15.50</span>
+                            <div class="rating">
+                                <i class='bx bxs-star' style="color:var(--secondary)"></i> 4.8
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1596272875729-ed2c21ebbbda?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Pet Bed">
+                        <div class="product-overlay">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn add-to-cart"><i class='bx bx-cart-add'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Comfort</div>
+                        <h3 class="product-title">Cloud Plush Bed</h3>
+                        <div class="product-footer">
+                            <span class="price">$45.00</span>
+                            <div class="rating">
+                                <i class='bx bxs-star' style="color:var(--secondary)"></i> 4.9
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1555541620-798782f0ad43?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Grooming">
+                        <div class="product-overlay">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn add-to-cart"><i class='bx bx-cart-add'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Grooming</div>
+                        <h3 class="product-title">Deluxe Brush</h3>
+                        <div class="product-footer">
+                            <span class="price">$12.99</span>
+                            <div class="rating">
+                                <i class='bx bxs-star' style="color:var(--secondary)"></i> 4.7
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center" style="margin-top: 50px;">
+                <a href="#shop" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Banner -->
+    <section id="services" style="background: var(--dark); color: white; padding: 60px 0; margin-top: 50px;">
+        <div class="container flex items-center justify-between" style="flex-wrap: wrap; gap: 30px;">
+            <div style="flex: 1; min-width: 300px;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Join our <span style="color: var(--secondary);">Newsletter</span></h2>
+                <p style="color: #94a3b8; margin-bottom: 30px;">Get 20% off your first order and stay updated with the latest pet care tips.</p>
+                <form style="display: flex; gap: 10px;">
+                    <input type="email" placeholder="Enter your email" style="padding: 12px 20px; border-radius: 50px; border: none; outline: none; flex: 1;">
+                    <button class="btn btn-primary" type="button">Subscribe</button>
+                </form>
+            </div>
+            <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
+                 <!-- Decorative Icons grid -->
+                 <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+                    <div class="glass" style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 15px; text-align: center;">
+                        <i class='bx bx-shield-quarter' style="font-size: 2rem; color: var(--primary);"></i>
+                        <p style="margin-top: 10px; font-size: 0.9rem;">Secure<br>Payment</p>
+                    </div>
+                    <div class="glass" style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 15px; text-align: center;">
+                        <i class='bx bxs-truck' style="font-size: 2rem; color: var(--secondary);"></i>
+                        <p style="margin-top: 10px; font-size: 0.9rem;">Fast<br>Delivery</p>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Overlay -->
+    <div id="search-overlay" class="glass" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 2000; align-items: start; justify-content: center; padding-top: 100px; background: rgba(255, 255, 255, 0.9);">
+        <div style="position: relative; width: 90%; max-width: 600px;">
+            <input type="text" id="search-input" placeholder="Search for products..." style="width: 100%; padding: 20px 50px 20px 25px; border-radius: 50px; border: 2px solid var(--primary); font-size: 1.2rem; outline: none; box-shadow: var(--shadow-lg);">
+            <button id="close-search" style="position: absolute; right: 20px; top: 50%; transform: translateY(-50%); background: none; font-size: 1.5rem; color: #64748b;"><i class='bx bx-x'></i></button>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="glass" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 2000; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.5);">
+        <div style="background: white; padding: 40px; border-radius: 20px; width: 90%; max-width: 500px; position: relative; box-shadow: var(--shadow-lg);">
+            <button id="close-contact" style="position: absolute; right: 20px; top: 20px; background: none; font-size: 1.5rem;"><i class='bx bx-x'></i></button>
+            <div class="section-title" style="margin-bottom: 30px;">
+                <h2>Contact <span class="text-gradient">Us</span></h2>
+                <p>We'd love to hear from you</p>
+            </div>
+            <form id="contact-form" style="display: flex; flex-direction: column; gap: 20px;">
+                <input type="text" placeholder="Your Name" required style="padding: 15px; border-radius: 10px; border: 1px solid #e2e8f0; outline: none;">
+                <input type="email" placeholder="Your Email" required style="padding: 15px; border-radius: 10px; border: 1px solid #e2e8f0; outline: none;">
+                <textarea placeholder="Message" required rows="4" style="padding: 15px; border-radius: 10px; border: 1px solid #e2e8f0; outline: none; resize: none;"></textarea>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="glass" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 2000; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.5);">
+        <div style="background: white; padding: 40px; border-radius: 20px; width: 90%; max-width: 400px; position: relative; box-shadow: var(--shadow-lg); text-align: center;">
+            <button id="close-login" style="position: absolute; right: 20px; top: 20px; background: none; font-size: 1.5rem;"><i class='bx bx-x'></i></button>
+            <h2 style="margin-bottom: 20px; font-size: 2rem;">Welcome <span class="text-gradient">Back</span></h2>
+            <form id="login-form" style="display: flex; flex-direction: column; gap: 15px;">
+                <input type="email" placeholder="Email Address" required style="padding: 12px 15px; border-radius: 10px; border: 1px solid #e2e8f0; outline: none;">
+                <input type="password" placeholder="Password" required style="padding: 12px 15px; border-radius: 10px; border: 1px solid #e2e8f0; outline: none;">
+                <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Login</button>
+            </form>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #64748b;">Don't have an account? <a href="#" style="color: var(--primary); font-weight: 600;">Sign up</a></p>
+        </div>
+    </div>
+
+    <!-- Notification Modal (For Alerts) -->
+    <div id="notification-modal" class="glass" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 2100; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.5);">
+        <div style="background: white; padding: 30px; border-radius: 20px; width: 90%; max-width: 400px; position: relative; box-shadow: var(--shadow-lg); text-align: center;">
+            <div id="notification-icon" style="font-size: 3rem; margin-bottom: 10px;"></div>
+            <h3 id="notification-title" style="margin-bottom: 10px; font-size: 1.5rem;"></h3>
+            <p id="notification-message" style="color: #64748b; margin-bottom: 20px;"></p>
+            <button id="close-notification" class="btn btn-primary">Okay</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
